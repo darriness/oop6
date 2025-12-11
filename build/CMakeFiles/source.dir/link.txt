@@ -1,0 +1,2 @@
+C:\msys64\ucrt64\bin\ar.exe qc libsource.a CMakeFiles/source.dir/src/npc.cpp.obj CMakeFiles/source.dir/src/belka.cpp.obj CMakeFiles/source.dir/src/pegas.cpp.obj CMakeFiles/source.dir/src/khight.cpp.obj CMakeFiles/source.dir/src/main.cpp.obj
+C:\msys64\ucrt64\bin\ranlib.exe libsource.a

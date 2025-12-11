@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/1/Desktop/for MAI/labs 2 year/ooop/oop6/build/tests[1]_tests.cmake")
+  include("C:/Users/1/Desktop/for MAI/labs 2 year/ooop/oop6/build/tests[1]_tests.cmake")
+else()
+  add_test(tests_NOT_BUILT tests_NOT_BUILT)
+endif()
